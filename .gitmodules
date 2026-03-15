@@ -1,0 +1,9 @@
+[submodule "firmware-esp32"]
+	path = firmware-esp32
+	url = https://github.com/rubensanrodrigues/ClimaNoLab-sensor-esp32
+[submodule "api"]
+	path = api
+	url = https://github.com/rubensanrodrigues/ClimaNoLab-api
+[submodule "ui"]
+	path = ui
+	url = https://github.com/rubensanrodrigues/ClimaNoLab-ui
